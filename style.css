@@ -1,0 +1,436 @@
+/* Universal Reset */
+* {
+  padding: 0px;
+  margin: 0px;
+  box-sizing: border-box;
+  /* scrollbar-width: none; */
+}
+::-webkit-scrollbar {
+  display: none;
+}
+/* Menu List Div */
+.menu_list_div {
+  margin-left: 70px;
+  position: fixed;
+}
+
+.menu_list_div > h3 {
+  font-weight: 900;
+  transform: scaleY(1.5);
+  margin-top: 30px;
+  margin-bottom: 50px;
+}
+
+.menu_list_div > ul {
+  padding: 0px;
+  list-style: none;
+}
+
+.menu_list_div > ul > li {
+  padding-bottom: 20px;
+}
+
+.menu_list_div > ul > li > a {
+  text-decoration: none;
+  color: black;
+}
+
+/* Food Image Card Div */
+.food_image_card_div > div {
+  margin-top: 30px;
+}
+
+.food_image_card_div > div > div > h3 {
+  font-weight: 900;
+  transform: scaleY(1.5);
+  margin-bottom: 20px;
+}
+
+.offer_image_card_div > div > div {
+  border: none;
+  box-shadow: -2px 2px 10px 2px gray;
+  height: 100%;
+}
+
+.offer_image_card_div > div > div > div {
+  justify-items: center;
+}
+
+.offer_image_card_div > div > div > div > a {
+  text-decoration: none;
+  color: black;
+}
+
+.offer_image_card_div > div > div > div > button {
+  border: none;
+  background-color: black;
+  color: white;
+  border-radius: 20px;
+  padding: 8px 60px;
+}
+
+/* Zinger Image Container Div */
+.zinger_image_container_div {
+  background-color: #f8f7f5;
+}
+
+.zinger_image_container_div {
+  /* Margin problem */
+  margin-top: 200px;
+}
+
+.zinger_image_container_div > div {
+  margin-bottom: 30px;
+}
+
+.zinger_image_container_div > div > div > h3 {
+  font-weight: 900;
+  transform: scaleY(1.5);
+  margin: 30px 20px 0px;
+}
+
+.zinger_image_card_div_1 > div > div,
+.zinger_image_card_div_2 > div > div,
+.zinger_image_card_div_3 > div > div,
+.zinger_image_card_div_4 > div > div {
+  background: transparent;
+  border: none;
+  border-radius: 0px;
+  margin: 0px 20px;
+}
+
+.zinger_image_card_div_1 > div > div > div > p > img,
+.zinger_image_card_div_2 > div > div > div > p > img,
+.zinger_image_card_div_3 > div > div > div > p > img,
+.zinger_image_card_div_4 > div > div > div > p > img {
+  padding-right: 5px;
+}
+
+.zinger_image_card_div_1 > div > div > div > button,
+.zinger_image_card_div_2 > div > div > div > button,
+.zinger_image_card_div_3 > div > div > div > button,
+.zinger_image_card_div_4 > div > div > div > button {
+  margin-top: 50px;
+  background-color: #e4002b;
+  color: white;
+  padding: 10px 40px;
+  border: none;
+  border-radius: 25px;
+}
+
+.zinger_image_card_div_1 > div > div > div > button > img,
+.zinger_image_card_div_2 > div > div > div > button > img,
+.zinger_image_card_div_3 > div > div > div > button > img,
+.zinger_image_card_div_4 > div > div > div > button > img {
+  padding-left: 10px;
+}
+
+/* Epic Bucket Image Div */
+.epic_bucket_heading > div {
+  margin-top: 50px;
+}
+
+.epic_bucket_image_div > div > div {
+  border: none;
+  box-shadow: -1px 0px 5px 1px gray, 1px 0px 5px 0px gray;
+  height: 100%;
+}
+
+.epic_bucket_image_div > div > div > div > p > img {
+  padding-right: 10px;
+}
+
+.epic_bucket_image_div > div > div > div > button {
+  margin-top: 50px;
+  border: none;
+  background-color: #e4002b;
+  color: white;
+  border-radius: 25px;
+  padding: 10px 40px;
+}
+
+.epic_bucket_image_div > div > div > div > button > img {
+  padding-left: 10px;
+}
+
+/* Gold Edition Div */
+.gold_edition_heading > div {
+  margin-top: 50px;
+}
+
+.gold_edition_image_div > div > div {
+  border: none;
+  height: 100%;
+}
+
+.gold_edition_image_div > div > div > div > p > img {
+  padding-right: 10px;
+}
+
+.gold_edition_image_div > div > div > div > button {
+  margin-top: 50px;
+  border: none;
+  border-radius: 25px;
+  background-color: #e4002b;
+  color: white;
+  padding: 10px 40px;
+}
+
+.gold_edition_image_div > div > div > div > button > img {
+  padding-left: 10px;
+}
+
+/* Box Meals Image Div */
+.box_meals_heading > div {
+  margin-top: 50px;
+}
+
+.box_meals_image_1 > div > div,
+.box_meals_image_2 > div > div {
+  border: none;
+  height: 100%;
+}
+
+.box_meals_image_1 > div > div > div > p > img,
+.box_meals_image_2 > div > div > div > p > img {
+  padding-right: 10px;
+}
+
+.box_meals_image_1 > div > div > div > button,
+.box_meals_image_2 > div > div > div > button {
+  border: none;
+  background-color: #e4002b;
+  color: white;
+  padding: 10px 40px;
+  border-radius: 25px;
+  margin-top: 50px;
+}
+
+.box_meals_image_1 > div > div > div > button > img,
+.box_meals_image_2 > div > div > div > button > img {
+  padding-left: 10px;
+}
+
+/* Variety Buckets Image Div */
+.variety_buckets_heading > div {
+  margin-top: 50px;
+}
+
+.variety_buckets_image_card_div_1 > div > div,
+.variety_buckets_image_card_div_2 > div > div {
+  border: none;
+  height: 100%;
+  box-shadow: 2px 2px 10px 5px #f8f7f5, -2px -2px 10px 5px #f0f7f5;
+}
+
+.variety_buckets_image_card_div_1 > div > div > div > p > img,
+.variety_buckets_image_card_div_2 > div > div > div > p > img {
+  padding-right: 10px;
+}
+
+.variety_buckets_image_card_div_1 > div > div > div > button,
+.variety_buckets_image_card_div_2 > div > div > div > button {
+  margin-top: 50px;
+  border: none;
+  background-color: #e4002b;
+  color: white;
+  padding: 10px 40px;
+  border-radius: 25px;
+}
+
+.variety_buckets_image_card_div_1 > div > div > div > button > img,
+.variety_buckets_image_card_div_2 > div > div > div > button > img {
+  padding-left: 10px;
+}
+
+/* Chicken Buckets Image Card Div */
+.chicken_buckets_heading > div {
+  margin-top: 50px;
+}
+
+.chicken_buckets_image_card_div_1 > div > div,
+.chicken_buckets_image_card_div_2 > div > div {
+  border: none;
+  height: 100%;
+  box-shadow: 2px 2px 10px -1px rgb(214, 214, 214);
+}
+
+.chicken_buckets_image_card_div_1 > div > div > div > p > img,
+.chicken_buckets_image_card_div_2 > div > div > div > p > img {
+  padding-right: 10px;
+}
+
+.chicken_buckets_image_card_div_1 > div > div > div > button,
+.chicken_buckets_image_card_div_2 > div > div > div > button {
+  border: none;
+  padding: 10px 40px;
+  background-color: #e4002b;
+  margin-top: 50px;
+  color: white;
+  border-radius: 25px;
+}
+
+.chicken_buckets_image_card_div_1 > div > div > div > button > img,
+.chicken_buckets_image_card_div_2 > div > div > div > button > img {
+  padding-left: 10px;
+}
+
+/* Burgers Image Card Div */
+.burgers_heading > div {
+  margin-top: 50px;
+}
+
+.burgers_image_card_div_1 > div > div,
+.burgers_image_card_div_2 > div > div {
+  border: none;
+  height: 100%;
+  box-shadow: 2px 2px 10px -1px rgb(214, 214, 214);
+}
+
+.burgers_image_card_div_1 > div > div > div > p > img,
+.burgers_image_card_div_2 > div > div > div > p > img {
+  padding-right: 10px;
+}
+
+.burgers_image_card_div_1 > div > div > div > button,
+.burgers_image_card_div_2 > div > div > div > button {
+  background-color: #e4002b;
+  border: none;
+  padding: 10px 40px;
+  color: white;
+  margin-top: 50px;
+  border-radius: 25px;
+}
+
+.burgers_image_card_div_1 > div > div > div > button > img,
+.burgers_image_card_div_2 > div > div > div > button > img {
+  padding-left: 10px;
+}
+
+/* Snacks Image Card Div */
+.snacks_heading > div {
+  margin-top: 50px;
+}
+
+.snacks_image_card_div_1 > div > div,
+.snacks_image_card_div_2 > div > div {
+  border: none;
+  height: 100%;
+  box-shadow: 2px 2px 10px -1px rgb(214, 214, 214);
+}
+
+.snacks_image_card_div_1 > div > div > div > p > img,
+.snacks_image_card_div_2 > div > div > div > p > img {
+  padding-right: 10px;
+}
+
+.snacks_image_card_div_1 > div > div > div > button,
+.snacks_image_card_div_2 > div > div > div > button {
+  background-color: #e4002b;
+  border: none;
+  padding: 10px 40px;
+  color: white;
+  margin-top: 50px;
+  border-radius: 25px;
+}
+
+.snacks_image_card_div_1 > div > div > div > button > img,
+.snacks_image_card_div_2 > div > div > div > button > img {
+  padding-left: 10px;
+}
+
+/* Rice Bowlz Image Card Div */
+.rice_bowlz_heading > div {
+  margin-top: 50px;
+}
+
+.rice_bowlz_image_card_div_1 > div > div,
+.rice_bowlz_image_card_div_2 > div > div {
+  border: none;
+  height: 100%;
+  box-shadow: 2px 2px 10px -1px rgb(214, 214, 214);
+}
+
+.snacks_image_card_div_1 > div > div > div > p > img,
+.rice_bowlz_image_card_div_2 > div > div > div > p > img {
+  padding-right: 10px;
+}
+
+.rice_bowlz_image_card_div_1 > div > div > div > button,
+.rice_bowlz_image_card_div_2 > div > div > div > button {
+  background-color: #e4002b;
+  border: none;
+  padding: 10px 40px;
+  color: white;
+  margin-top: 50px;
+  border-radius: 25px;
+}
+
+.rice_bowlz_image_card_div_1 > div > div > div > button > img,
+.rice_bowlz_image_card_div_2 > div > div > div > button > img {
+  padding-left: 10px;
+}
+
+/* Bevrage & Desserts Image Card Div */
+.beverage_desserts_heading > div {
+  margin-top: 50px;
+}
+
+.beverage_desserts_image_card_div_1 > div > div,
+.beverage_desserts_image_card_div_2 > div > div {
+  border: none;
+  height: 100%;
+  box-shadow: 2px 2px 10px -1px rgb(214, 214, 214);
+}
+
+.beverage_desserts_image_card_div_1 > div > div > div > p > img,
+.beverage_desserts_image_card_div_2 > div > div > div > p > img {
+  padding-right: 10px;
+}
+
+.beverage_desserts_image_card_div_1 > div > div > div > button,
+.beverage_desserts_image_card_div_2 > div > div > div > button {
+  background-color: #e4002b;
+  border: none;
+  padding: 10px 40px;
+  color: white;
+  margin-top: 50px;
+  border-radius: 25px;
+}
+
+.beverage_desserts_image_card_div_1 > div > div > div > button > img,
+.beverage_desserts_image_card_div_2 > div > div > div > button > img {
+  padding-left: 10px;
+}
+
+/* Veg Image Card Div */
+.veg_heading > div {
+  margin-top: 50px;
+}
+
+.veg_image_card_div_1 > div > div,
+.veg_image_card_div_2 > div > div {
+  border: none;
+  height: 100%;
+  box-shadow: 2px 2px 10px -1px rgb(214, 214, 214);
+}
+
+.veg_image_card_div_1 > div > div > div > p > img,
+.veg_image_card_div_2 > div > div > div > p > img {
+  padding-right: 10px;
+}
+
+.veg_image_card_div_1 > div > div > div > button,
+.veg_image_card_div_2 > div > div > div > button {
+  background-color: #e4002b;
+  border: none;
+  padding: 10px 40px;
+  color: white;
+  margin-top: 50px;
+  border-radius: 25px;
+}
+
+.veg_image_card_div_1 > div > div > div > button > img,
+.veg_image_card_div_2 > div > div > div > button > img {
+  padding-left: 10px;
+}
